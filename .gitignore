@@ -1,0 +1,18 @@
+# 运行数据 / 密钥（绝不入库）
+config.json
+*_token.txt
+github_token.txt
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+dist/
+build/
+out/
+*.zip
+*.exe
+.DS_Store
+.idea/
+.vscode/
+.workbuddy/

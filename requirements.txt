@@ -1,0 +1,5 @@
+# 平台插件运行依赖（仅限平台白名单内）
+# requests / openpyxl：抓取与 Excel；pymysql：按登录账号存 Key（平台已自带）
+requests>=2.28
+openpyxl>=3.1
+pymysql>=1.0

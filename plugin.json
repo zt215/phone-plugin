@@ -1,0 +1,11 @@
+{
+  "key": "phone",
+  "name": "企业联系电话获取与验证",
+  "icon": "📞",
+  "version": "1.2.0",
+  "desc": "导入企业名单 → 多源抓取 → 交叉验证（手机号优先）→ 导出 Excel；Key 按登录账号各自保存",
+  "author": "一合科技",
+  "blueprint": "views:bp",
+  "url_prefix": "/p/phone",
+  "timeout": 900
+}
