@@ -22,7 +22,7 @@ Release 附件 `phone-plugin-v<version>.zip` 供手动上传安装。
 | `templates/phone_index.html` | 完整页面（内联 CSS/JS，继承平台 `plugin_base.html`） |
 | `tools/publish_github.py` | 一键打包 + 建 Release + 传附件 |
 
-完整使用说明见 `插件说明.md`（仓库内 `README.md` 为插件说明正文）。
+下方正文即完整使用说明（同一份内容也单独存了一份 `插件说明.md`，方便打进发布包）。
 
 ---
 
