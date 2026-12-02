@@ -7,6 +7,7 @@ Release 附件 `phone-plugin-v<version>.zip` 供手动上传安装。
 - 更新：改 `plugin.json` 的 `version` → `python tools/publish_github.py --push`，
   tag 必须写 `v<version>`（`v1.2.0` → 版本号 `1.2.0`），平台才认作新版本
 - 手动上传：下载 Release 里的 zip，在「上传 zip」页签选它
+- 发布规范：`zt215/plugin-dev-template` 仓库里的 `GitHub上传格式与要求.md`（tag / 附件名 / .gitignore 的硬要求）
 
 > 密钥（高德 Key / 百度 AK / Cookie）**不要写进仓库**：填在插件页面，按登录账号存平台数据库。
 > 服务端可用 `AMAP_KEY` / `BAIDU_AK` / `PHONE_BIZ_COOKIE` 环境变量做全公司兜底。
